@@ -7,6 +7,6 @@
 
 import Foundation
 
-let defaultsSuiteName = "group.de.brightintosh.app"
-let brightintoshActiveControlKind = "de.brightintosh.app.Widgets.Toggle"
-let controlActiveToggleNotificationName = Notification.Name("de.brightintosh.intent.setActive")
+let defaultsSuiteName = "group.com.manvendrask.brightintosh"
+let brightintoshActiveControlKind = "com.manvendrask.BrightIntosh.Widgets.Toggle"
+let controlActiveToggleNotificationName = Notification.Name("com.manvendrask.brightintosh.intent.setActive")
